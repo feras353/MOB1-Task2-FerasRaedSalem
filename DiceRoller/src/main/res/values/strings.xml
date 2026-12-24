@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DiceRoller</string>
+    <string name="roll">Roll</string>
+    <string name="dice_image_desc">Dice face</string>
+    <string name="dice_rolled_desc">Dice showing %1$d</string>
+</resources>
