@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Courses List App</string>
+    <string name="course_architecture">Architecture</string>
+    <string name="course_crafts">Crafts</string>
+    <string name="course_design">Design</string>
+    <string name="course_culinary">Culinary</string>
+    <string name="course_fashion">Fashion</string>
+    <string name="course_film">Film</string>
+    <string name="course_gaming">Gaming</string>
+    <string name="course_drawing">Drawing</string>
+    <string name="course_lifestyle">Lifestyle</string>
+    <string name="course_music">Music</string>
+    <string name="course_painting">Painting</string>
+    <string name="course_photography">Photography</string>
+    <string name="course_physics">Physics</string>
+    <string name="course_tech">Tech</string>
+    <string name="courses_count_format">%1$d</string>
+</resources>
